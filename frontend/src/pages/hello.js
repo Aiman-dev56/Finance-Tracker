@@ -17,3 +17,5 @@ let { theme, language, notifications } = settings;
 console.log(
   `Theme: ${theme}, Language: ${language}, Notifications: ${notifications}`,
 );
+
+let numbers = [1, 2, 3, 4, 5];
