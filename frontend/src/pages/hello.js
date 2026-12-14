@@ -8,4 +8,5 @@ console.log(greeting);
 
 const settings = {
   theme: "dark",
+  language: "en",
 };
