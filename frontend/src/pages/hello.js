@@ -11,3 +11,5 @@ const settings = {
   language: "en",
   notifications: true,
 };
+
+let { theme, language, notifications } = settings;
