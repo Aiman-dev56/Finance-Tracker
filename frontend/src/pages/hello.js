@@ -13,3 +13,7 @@ const settings = {
 };
 
 let { theme, language, notifications } = settings;
+
+console.log(
+  `Theme: ${theme}, Language: ${language}, Notifications: ${notifications}`,
+);
