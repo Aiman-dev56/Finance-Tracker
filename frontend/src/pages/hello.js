@@ -43,3 +43,6 @@ class Person {
     return `Hello, my name is ${this.name}.`;
   }
 }
+
+let person = new Person("Alice");
+console.log(person.greet());
