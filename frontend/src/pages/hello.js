@@ -56,3 +56,8 @@ const promise = new Promise((resolve, reject) => {
 promise.then((message) => {
   console.log(message);
 });
+
+var asyncFunction = async () => {
+  let result = await promise;
+  console.log(result);
+};
