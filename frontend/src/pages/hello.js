@@ -29,3 +29,7 @@ function add(a, b) {
 }
 
 console.log(`Sum: ${add(5, 10)}`);
+
+let multiply = (a, b) => a * b;
+
+console.log(`Product: ${multiply(5, 10)}`);
