@@ -46,3 +46,9 @@ class Person {
 
 let person = new Person("Alice");
 console.log(person.greet());
+
+const promise = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    resolve("Promise resolved!");
+  }, 1000);
+});
