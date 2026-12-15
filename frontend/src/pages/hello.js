@@ -52,3 +52,7 @@ const promise = new Promise((resolve, reject) => {
     resolve("Promise resolved!");
   }, 1000);
 });
+
+promise.then((message) => {
+  console.log(message);
+});
