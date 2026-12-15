@@ -33,3 +33,13 @@ console.log(`Sum: ${add(5, 10)}`);
 let multiply = (a, b) => a * b;
 
 console.log(`Product: ${multiply(5, 10)}`);
+
+class Person {
+  constructor(name) {
+    this.name = name;
+  }
+
+  greet() {
+    return `Hello, my name is ${this.name}.`;
+  }
+}
