@@ -61,3 +61,7 @@ var asyncFunction = async () => {
   let result = await promise;
   console.log(result);
 };
+
+asyncFunction();
+
+const fs = require("fs");
