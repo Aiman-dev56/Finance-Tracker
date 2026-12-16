@@ -95,3 +95,5 @@ app.get("/", (req, res) => {
 app.listen(3001, () => {
   console.log("Express server running at http://localhost:3001/");
 });
+
+let array = [1, 2, 3, 4, 5];
