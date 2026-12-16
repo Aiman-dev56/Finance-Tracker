@@ -91,3 +91,7 @@ const app = express();
 app.get("/", (req, res) => {
   res.send("Hello, Express!");
 });
+
+app.listen(3001, () => {
+  console.log("Express server running at http://localhost:3001/");
+});
