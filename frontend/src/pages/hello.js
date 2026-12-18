@@ -123,3 +123,5 @@ let formattedDate = date.toISOString();
 console.log(`Formatted Date (ISO): ${formattedDate}`);
 
 let regex = /hello/i;
+
+console.log(`Regex Test for 'hello': ${regex.test("Hello, World!")}`);
