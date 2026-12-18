@@ -115,3 +115,5 @@ let uniqueArray = [...new Set([1, 2, 2, 3, 4, 4, 5])];
 console.log(`Unique Array: ${uniqueArray}`);
 
 let date = new Date();
+
+console.log(`Current Date and Time: ${date.toString()}`);
