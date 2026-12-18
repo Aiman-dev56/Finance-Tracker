@@ -105,3 +105,5 @@ console.log(`Squared Array: ${squaredArray}`);
 let filteredArray = array.filter((num) => num % 2 === 0);
 
 console.log(`Filtered Array (Even Numbers): ${filteredArray}`);
+
+let sumOfArray = array.reduce((acc, num) => acc + num, 0);
