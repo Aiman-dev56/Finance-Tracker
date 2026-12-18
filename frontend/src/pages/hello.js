@@ -111,3 +111,5 @@ let sumOfArray = array.reduce((acc, num) => acc + num, 0);
 console.log(`Sum of Array: ${sumOfArray}`);
 
 let uniqueArray = [...new Set([1, 2, 2, 3, 4, 4, 5])];
+
+console.log(`Unique Array: ${uniqueArray}`);
