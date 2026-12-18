@@ -119,3 +119,5 @@ let date = new Date();
 console.log(`Current Date and Time: ${date.toString()}`);
 
 let formattedDate = date.toISOString();
+
+console.log(`Formatted Date (ISO): ${formattedDate}`);
