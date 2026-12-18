@@ -103,3 +103,5 @@ let squaredArray = array.map((num) => num * num);
 console.log(`Squared Array: ${squaredArray}`);
 
 let filteredArray = array.filter((num) => num % 2 === 0);
+
+console.log(`Filtered Array (Even Numbers): ${filteredArray}`);
