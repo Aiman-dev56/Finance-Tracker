@@ -125,3 +125,5 @@ console.log(`Formatted Date (ISO): ${formattedDate}`);
 let regex = /hello/i;
 
 console.log(`Regex Test for 'hello': ${regex.test("Hello, World!")}`);
+
+let jsonString = '{"name": "Alice", "age": 30}';
