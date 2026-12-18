@@ -101,3 +101,5 @@ let array = [1, 2, 3, 4, 5];
 let squaredArray = array.map((num) => num * num);
 
 console.log(`Squared Array: ${squaredArray}`);
+
+let filteredArray = array.filter((num) => num % 2 === 0);
