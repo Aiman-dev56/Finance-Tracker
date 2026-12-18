@@ -117,3 +117,5 @@ console.log(`Unique Array: ${uniqueArray}`);
 let date = new Date();
 
 console.log(`Current Date and Time: ${date.toString()}`);
+
+let formattedDate = date.toISOString();
