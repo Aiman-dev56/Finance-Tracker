@@ -121,3 +121,5 @@ console.log(`Current Date and Time: ${date.toString()}`);
 let formattedDate = date.toISOString();
 
 console.log(`Formatted Date (ISO): ${formattedDate}`);
+
+let regex = /hello/i;
