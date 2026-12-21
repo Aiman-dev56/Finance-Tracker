@@ -137,3 +137,5 @@ console.log(
 let newJsonString = JSON.stringify(jsonObject);
 
 console.log(`Stringified JSON: ${newJsonString}`);
+
+let set = new Set([1, 2, 3, 4, 5]);
