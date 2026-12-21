@@ -133,3 +133,5 @@ let jsonObject = JSON.parse(jsonString);
 console.log(
   `Parsed JSON Object: Name - ${jsonObject.name}, Age - ${jsonObject.age}`,
 );
+
+let newJsonString = JSON.stringify(jsonObject);
