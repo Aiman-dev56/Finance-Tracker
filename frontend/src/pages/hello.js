@@ -135,3 +135,5 @@ console.log(
 );
 
 let newJsonString = JSON.stringify(jsonObject);
+
+console.log(`Stringified JSON: ${newJsonString}`);
