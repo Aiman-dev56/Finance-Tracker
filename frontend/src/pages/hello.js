@@ -159,3 +159,6 @@ let obj2 = {};
 
 weakSet.add(obj1);
 weakSet.add(obj2);
+
+console.log(`WeakSet has obj1: ${weakSet.has(obj1)}`);
+console.log(`WeakSet has obj2: ${weakSet.has(obj2)}`);
