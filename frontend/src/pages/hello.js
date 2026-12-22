@@ -144,3 +144,5 @@ set.add(6);
 set.delete(3);
 
 console.log(`Set Contents: ${[...set]}`);
+
+let map = new Map();
