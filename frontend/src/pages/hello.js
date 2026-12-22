@@ -149,3 +149,5 @@ let map = new Map();
 
 map.set("name", "Alice");
 map.set("age", 30);
+
+console.log(`Map Contents: Name - ${map.get("name")}, Age - ${map.get("age")}`);
