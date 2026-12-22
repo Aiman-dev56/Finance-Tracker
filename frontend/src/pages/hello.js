@@ -153,3 +153,6 @@ map.set("age", 30);
 console.log(`Map Contents: Name - ${map.get("name")}, Age - ${map.get("age")}`);
 
 let weakSet = new WeakSet();
+
+let obj1 = {};
+let obj2 = {};
