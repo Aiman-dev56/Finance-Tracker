@@ -146,3 +146,6 @@ set.delete(3);
 console.log(`Set Contents: ${[...set]}`);
 
 let map = new Map();
+
+map.set("name", "Alice");
+map.set("age", 30);
