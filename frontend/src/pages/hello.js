@@ -178,3 +178,5 @@ let hash = crypto.createHash("sha256").update("Hello, World!").digest("hex");
 console.log(`SHA-256 Hash: ${hash}`);
 
 const os = require("os");
+
+console.log(`Operating System: ${os.type()}`);
