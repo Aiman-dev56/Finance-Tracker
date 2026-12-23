@@ -170,3 +170,5 @@ weakMap.set(obj2, "Object 2");
 
 console.log(`WeakMap has obj1: ${weakMap.has(obj1)}`);
 console.log(`WeakMap has obj2: ${weakMap.has(obj2)}`);
+
+const crypto = require("crypto");
