@@ -174,3 +174,5 @@ console.log(`WeakMap has obj2: ${weakMap.has(obj2)}`);
 const crypto = require("crypto");
 
 let hash = crypto.createHash("sha256").update("Hello, World!").digest("hex");
+
+console.log(`SHA-256 Hash: ${hash}`);
