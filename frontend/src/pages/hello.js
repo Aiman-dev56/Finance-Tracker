@@ -180,3 +180,5 @@ console.log(`SHA-256 Hash: ${hash}`);
 const os = require("os");
 
 console.log(`Operating System: ${os.type()}`);
+
+console.log(`Platform: ${os.platform()}`);
