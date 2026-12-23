@@ -164,3 +164,6 @@ console.log(`WeakSet has obj1: ${weakSet.has(obj1)}`);
 console.log(`WeakSet has obj2: ${weakSet.has(obj2)}`);
 
 let weakMap = new WeakMap();
+
+weakMap.set(obj1, "Object 1");
+weakMap.set(obj2, "Object 2");
