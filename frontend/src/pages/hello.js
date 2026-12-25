@@ -198,3 +198,13 @@ let uptime = os.uptime();
 
 console.log(`System Uptime: ${uptime} seconds`);
 var path = require("path");
+
+let filePath = path.join(__dirname, "example.txt");
+
+console.log(`File Path: ${filePath}`);
+
+let fileName = path.basename(filePath);
+
+console.log(`File Name: ${fileName}`);
+
+let dirName = path.dirname(filePath);
