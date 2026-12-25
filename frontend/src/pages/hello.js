@@ -186,3 +186,15 @@ console.log(`Platform: ${os.platform()}`);
 let cpuInfo = os.cpus();
 
 console.log(`CPU Info: ${JSON.stringify(cpuInfo)}`);
+let memoryInfo = os.totalmem();
+
+console.log(`Total Memory: ${memoryInfo} bytes`);
+
+let freeMemory = os.freemem();
+
+console.log(`Free Memory: ${freeMemory} bytes`);
+
+let uptime = os.uptime();
+
+console.log(`System Uptime: ${uptime} seconds`);
+var path = require("path");
