@@ -202,5 +202,3 @@ var path = require("path");
 let filePath = path.join(__dirname, "example.txt");
 
 console.log(`File Path: ${filePath}`);
-
-let fileName = path.basename(filePath);
