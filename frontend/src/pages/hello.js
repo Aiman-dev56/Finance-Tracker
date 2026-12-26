@@ -212,5 +212,3 @@ let dirName = path.dirname(filePath);
 console.log(`Directory Name: ${dirName}`);
 
 let extName = path.extname(filePath);
-
-console.log(`File Extension: ${extName}`);
