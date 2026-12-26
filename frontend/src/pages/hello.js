@@ -208,3 +208,5 @@ let fileName = path.basename(filePath);
 console.log(`File Name: ${fileName}`);
 
 let dirName = path.dirname(filePath);
+
+console.log(`Directory Name: ${dirName}`);
