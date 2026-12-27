@@ -216,3 +216,5 @@ let dirName = path.dirname(filePath);
 console.log(`Directory Name: ${dirName}`);
 
 let normalizedPath = path.normalize(filePath);
+
+console.log(`Normalized Path: ${normalizedPath}`);
