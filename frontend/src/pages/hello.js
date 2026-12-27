@@ -226,3 +226,5 @@ console.log(`Relative Path: ${relativePath}`);
 let absolutePath = path.resolve(filePath);
 
 console.log(`Absolute Path: ${absolutePath}`);
+
+let isAbsolutePath = path.isAbsolute(filePath);
