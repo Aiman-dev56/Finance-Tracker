@@ -214,3 +214,5 @@ console.log(`File Extension: ${fileExtension}`);
 let dirName = path.dirname(filePath);
 
 console.log(`Directory Name: ${dirName}`);
+
+let normalizedPath = path.normalize(filePath);
