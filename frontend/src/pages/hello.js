@@ -230,3 +230,5 @@ console.log(`Absolute Path: ${absolutePath}`);
 let isAbsolutePath = path.isAbsolute(filePath);
 
 console.log(`Is Absolute Path: ${isAbsolutePath}`);
+
+let parsedPath = path.parse(filePath);
