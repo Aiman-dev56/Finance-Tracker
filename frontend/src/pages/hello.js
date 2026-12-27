@@ -208,3 +208,5 @@ let fileName = path.basename(filePath);
 console.log(`File Name: ${fileName}`);
 
 let fileExtension = path.extname(filePath);
+
+console.log(`File Extension: ${fileExtension}`);
