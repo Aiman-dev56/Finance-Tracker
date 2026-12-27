@@ -228,3 +228,5 @@ let absolutePath = path.resolve(filePath);
 console.log(`Absolute Path: ${absolutePath}`);
 
 let isAbsolutePath = path.isAbsolute(filePath);
+
+console.log(`Is Absolute Path: ${isAbsolutePath}`);
