@@ -220,3 +220,5 @@ let normalizedPath = path.normalize(filePath);
 console.log(`Normalized Path: ${normalizedPath}`);
 
 let relativePath = path.relative(dirName, filePath);
+
+console.log(`Relative Path: ${relativePath}`);
