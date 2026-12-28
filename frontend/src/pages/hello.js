@@ -248,3 +248,5 @@ let pathToString = pathSegments.join(path.sep);
 console.log(`Path to String: ${pathToString}`);
 
 let pathWithQuery = path.join(filePath, "?query=param");
+
+console.log(`Path with Query: ${pathWithQuery}`);
