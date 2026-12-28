@@ -234,3 +234,5 @@ console.log(`Is Absolute Path: ${isAbsolutePath}`);
 let parsedPath = path.parse(filePath);
 
 console.log(`Parsed Path: ${JSON.stringify(parsedPath)}`);
+
+let joinedPath = path.join(dirName, "subdir", "file.txt");
