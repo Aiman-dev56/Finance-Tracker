@@ -244,3 +244,5 @@ let pathSegments = filePath.split(path.sep);
 console.log(`Path Segments: ${pathSegments}`);
 
 let pathToString = pathSegments.join(path.sep);
+
+console.log(`Path to String: ${pathToString}`);
