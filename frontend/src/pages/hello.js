@@ -250,3 +250,5 @@ console.log(`Path to String: ${pathToString}`);
 let pathWithQuery = path.join(filePath, "?query=param");
 
 console.log(`Path with Query: ${pathWithQuery}`);
+
+let pathWithHash = path.join(filePath, "#hash");
