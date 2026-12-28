@@ -252,3 +252,5 @@ let pathWithQuery = path.join(filePath, "?query=param");
 console.log(`Path with Query: ${pathWithQuery}`);
 
 let pathWithHash = path.join(filePath, "#hash");
+
+console.log(`Path with Hash: ${pathWithHash}`);
