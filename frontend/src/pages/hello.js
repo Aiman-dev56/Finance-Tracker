@@ -236,3 +236,5 @@ let parsedPath = path.parse(filePath);
 console.log(`Parsed Path: ${JSON.stringify(parsedPath)}`);
 
 let joinedPath = path.join(dirName, "subdir", "file.txt");
+
+console.log(`Joined Path: ${joinedPath}`);
