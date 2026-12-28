@@ -240,3 +240,5 @@ let joinedPath = path.join(dirName, "subdir", "file.txt");
 console.log(`Joined Path: ${joinedPath}`);
 
 let pathSegments = filePath.split(path.sep);
+
+console.log(`Path Segments: ${pathSegments}`);
