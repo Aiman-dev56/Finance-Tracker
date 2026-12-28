@@ -242,3 +242,5 @@ console.log(`Joined Path: ${joinedPath}`);
 let pathSegments = filePath.split(path.sep);
 
 console.log(`Path Segments: ${pathSegments}`);
+
+let pathToString = pathSegments.join(path.sep);
