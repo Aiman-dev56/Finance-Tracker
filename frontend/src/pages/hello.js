@@ -266,3 +266,5 @@ console.log(`Path with Trailing Slash: ${pathWithTrailingSlash}`);
 let pathWithLeadingSlash = path.join("/", filePath);
 
 console.log(`Path with Leading Slash: ${pathWithLeadingSlash}`);
+
+let pathWithMultipleSlashes = path.join(filePath, "///subdir///file.txt");
