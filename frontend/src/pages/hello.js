@@ -258,3 +258,5 @@ console.log(`Path with Hash: ${pathWithHash}`);
 let pathWithBoth = path.join(filePath, "?query=param#hash");
 
 console.log(`Path with Both Query and Hash: ${pathWithBoth}`);
+
+let pathWithTrailingSlash = path.join(filePath, "/");
