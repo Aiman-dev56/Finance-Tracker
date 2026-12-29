@@ -256,3 +256,5 @@ let pathWithHash = path.join(filePath, "#hash");
 console.log(`Path with Hash: ${pathWithHash}`);
 
 let pathWithBoth = path.join(filePath, "?query=param#hash");
+
+console.log(`Path with Both Query and Hash: ${pathWithBoth}`);
