@@ -279,3 +279,5 @@ console.log(`Path with Dot: ${pathWithDot}`);
 console.log(`Path with Dot Dot: ${pathWithDotDot}`);
 
 let pathWithSpaces = path.join(filePath, "sub dir", "file name.txt");
+
+console.log(`Path with Spaces: ${pathWithSpaces}`);
