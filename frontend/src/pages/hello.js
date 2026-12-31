@@ -274,3 +274,5 @@ console.log(`Path with Multiple Slashes: ${pathWithMultipleSlashes}`);
 let pathWithDot = path.join(filePath, "./subdir/file.txt");
 
 console.log(`Path with Dot: ${pathWithDot}`);
+
+let pathWithDoubleDot = path.join(filePath, "../subdir/file.txt");
